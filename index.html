@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  
+<meta charset="UTF-8">
+  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+<title>Mon PaaS privé - Fatma</title>
+  
+<style>
+    
+body { font-family: Arial, sans-serif; background: #1e1e2e; color: #f5f5f5; text-align: center; padding: 60px 20px; }
+    
+h1 { color: #e57000; font-size: 2.4em; }
+    
+.carte { background: #2a2a3d; border-radius: 12px; max-width: 640px; margin: 30px auto; padding: 25px; text-align: left; }
+    
+li { margin: 8px 0; }
+    
+.version { color: #8fd18f; font-weight: bold; }
+  
+</style>
+</head>
+<body>
+  
+<h1>🚀 Déployé automatiquement par mon PaaS privé</h1>
+  
+<p>Ce site vient de mon dépôt GitHub et tourne dans un conteneur LXC créé par Terraform sur Proxmox VE.</p>
+  
+<div class="carte">
+    
+<h2>Chaîne de déploiement</h2>
+    
+<ol>
+      
+<li>Le code est poussé sur GitHub</li>
+      
+<li>Terraform crée un conteneur via l'API Proxmox (jeton à privilèges limités)</li>
+      
+<li>La plateforme se connecte en SSH par clé</li>
+      
+<li>Nginx est installé et le dépôt est cloné</li>
+      
+<li>Le site est en ligne</li>
+    
+</ol>
+    
+<p class="version">Version 1</p>
+  
+</div>
+  
+<p>Projet Virtualisation &amp; Cloud – Décembre 2026</p>
+</body>
+</html>
